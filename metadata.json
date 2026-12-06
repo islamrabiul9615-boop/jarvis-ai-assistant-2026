@@ -1,0 +1,12 @@
+{
+  "name": "JARVIS — Personal Android AI Assistant",
+  "description": "Futuristic mobile-first personal AI assistant with Hindi, Hinglish, and English voice interaction, Hey Jarvis wake phrase, neural TTS, Android app intents, device controls, and permission-based automation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
